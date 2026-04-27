@@ -1,0 +1,17 @@
+﻿# local env
+.env.local
+.env*.local
+
+# dependencies
+node_modules
+
+# next
+.next
+out
+
+# production
+build
+
+# misc
+.DS_Store
+Thumbs.db
